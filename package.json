@@ -1,0 +1,24 @@
+{
+  "name": "pere-marketplace-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/src/index.js",
+    "test": "cmd /c npm run build && node dist/test/auto-mapper.test.js && node dist/test/attribute-builder.test.js && node dist/test/attribute-override-store.test.js && node dist/test/ozon-dictionary-cache.test.js && node dist/test/ozon-category-cache.test.js && node dist/test/ozon-persistent-cache.test.js && node dist/test/wb-client.test.js && node dist/test/wb-to-ozon-executor.test.js && node dist/test/openrouter-agent.test.js && node dist/test/transfer-job-service.test.js"
+  },
+  "dependencies": {
+    "fastify": "^5.6.1",
+    "pino-pretty": "^13.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.6.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}
